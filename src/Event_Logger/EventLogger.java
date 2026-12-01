@@ -35,7 +35,7 @@ public class EventLogger {
         }
         if(outputDestination.contains("file")){
             try {
-                saveLogsFile("logs.txt");
+                    saveLogsFile("logs.txt");
                 System.out.println("Logs saved to logs.txt.");
             } catch (IOException e) {
                 throw new RuntimeException(e);
